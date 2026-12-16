@@ -34,8 +34,8 @@
         "name": "Quick Sigma",
                 "description": "An iPhone app that makes it easy to enter numbers and get a total for each category right away. All data stays on the device.",
         "operatingSystem": "iOS",
-        "softwareVersion": "2.1.1",
-        "dateModified": "2026-11-22",
+        "softwareVersion": "2.2",
+        "dateModified": "2026-12-16",
         "inLanguage": "en",
         "author": {
             "@type": "Person",
@@ -174,7 +174,7 @@
             <p class="lead">Quick Sigma is an iPhone app that makes it easy to enter numbers and get a total for each category right away. Key in figures from receipts, sales slips, and other paperwork the way you would on a calculator. It was built so you never have to go through the same stack of paper twice.</p>
             <p class="meta">This page is written and maintained by the developer of Quick Sigma, <a class="nobr" href="https://apps.apple.com/developer/hiroshi-sakakibara/id1895531264">Hiroshi Sakakibara</a>.</p>
             <!-- ★版を出したら直す: Last updated と App version（time の datetime も） -->
-            <p class="meta">Last updated: <time datetime="2026-11-29">November 29, 2026</time> / App version: 2.1.1</p>
+            <p class="meta">Last updated: <time datetime="2026-12-16">December 16, 2026</time> / App version: 2.2</p>
             <a class="badgelink" href="https://apps.apple.com/app/quick-sigma/id6763864059"><img class="badge" src="badge-app-store-en-black.svg" alt="Download on the App Store" width="144" height="48"></a>
         </div>
 
@@ -189,7 +189,7 @@
                 <li><strong>Tap keys to enter your numbers</strong><br>
                     The groups and items you set up become keys on your calculator. Just tap Group → Item → number.</li>
                 <li><strong>Tap the ∑ (Totals) key</strong><br>
-                    You get subtotals and the grand total. Switch between views (by group, by item, or by date), or total a period such as this week, this month, or last month. Each total also shows how many entries went into it.</li>
+                    You get subtotals and the grand total. Switch between views (by group, by item, or by date), or total a period such as this week, last month, or this year. Each total also shows how many entries went into it.</li>
             </ol>
         </div>
 
@@ -230,8 +230,8 @@
             <h2>Make it fit the way you work</h2>
             <ul>
                 <li><strong>Unit label and digits:</strong> Each tab can have its own unit label ($, kg, boxes, and so on), placed before or after the number. The label is for display only and doesn't affect any calculation. For digits, choose between "Normal" (up to 8 digits and 2 decimal places) and "Detailed numbers" (up to 4 digits and 6 decimal places).</li>
-                <li><strong>Key colors:</strong> Choose from five color themes for the number keys, and from five colors each for the group keys and the item keys. All of them are free. Group keys and item keys can't share a color, so the color also tells you which one you're choosing.</li>
-                <li><strong>Key layout:</strong> Besides the 3×4 (Normal) layout, there are 3×3 (Wide) and 4×4 (Expanded) layouts. (3×3 and 4×4 are part of the Full Plan.)</li>
+                <li><strong>Key colors:</strong> Choose from five color themes for the number keys, and from five colors each for the group keys, the item keys, and the New Entry keys. All of them are free. Group keys and item keys can't share a color, so the color also tells you which one you're choosing.</li>
+                <li><strong>Key layout:</strong> Besides the 3×4 (Normal) layout, there are 3×4 (Wide) and 4×4 (Expanded) layouts. (Wide and Expanded are part of the Full Plan.)</li>
             </ul>
         </div>
 
@@ -267,8 +267,8 @@
                 <li><strong>Tap the date at the top of the entry screen to change it.</strong> This changes the date for every number in that record. It's like rewriting the date at the top of a page.</li>
                 <li><strong>You can't move a single number to a different date.</strong> To enter a number under another date, choose that date's record under "Input history" on the Home screen, go from the list to the entry screen, and add it with a New Entry key.</li>
                 <li><strong>If a record for the same date already exists when you start:</strong> When the date that's filled in already has a record in that tab, you're asked whether to add to that record or create a new one.</li>
-                <!-- ★アプリを直したら書き直す: 日付を変えたときにも確認を出すようにしたら、この行 -->
-                <li><strong>If you change the date partway through:</strong> Even if the tab already has a record for the new date, the two aren't merged. Yours stays a separate record. To total them together, choose the tab in Totals settings and select both records for that date.</li>
+                <!-- ★アプリを直したら書き直す: 日付を変えたときの確認（v2.2 の形）。動きをまた変えたら、この行 -->
+                <li><strong>If you change the date to one that already has a record in that tab:</strong> You're asked whether to add to the existing record or keep yours separate. If you add to it, the two become one record and can't be split apart later. If you keep them separate, you can still total them together: choose the tab in Totals settings and select both records for that date.</li>
                 <li>The candidate dates you see when you start come from your day-of-week settings. They don't depend on what you've actually entered.</li>
             </ul>
         </div>
@@ -379,7 +379,7 @@ Household,2026-11-15,,Food,Vegetables,2.98</pre>
                 <li>Changing what's in Main (swapping which tab, groups, and items count as Main)</li>
                 <li>Custom digit limits (how many integer and decimal places an entry can have)</li>
                 <li>Saving 0 as an entry</li>
-                <li>Key layouts (3×3 and 4×4)</li>
+                <li>More key layouts: 3×4 (Wide) and 4×4 (Expanded)</li>
                 <li>CSV export (opens in spreadsheet apps)</li>
             </ul>
             <p>Monthly and yearly plans are available. Prices are shown on the App Store and on the in-app purchase screen. Canceling never deletes your data. Viewing, totals, and backup remain available, and you can keep adding entries to the tab, groups, and items marked Main.</p>
